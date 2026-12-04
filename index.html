@@ -397,7 +397,7 @@
       if (changingPage) window.scrollTo(0, 0);
       if (view === 'call') restartCallTimer();
       if (view === 'update') beginUpdate();
-      if (view === 'install') { /* Download starts when the button is pressed. */ }
+      if (install && changingPage) triggerDownload();
     }
 
     function navigate(view) {
